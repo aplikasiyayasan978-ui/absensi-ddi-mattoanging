@@ -1,9 +1,8 @@
 // js/app.js
 
 // KONFIGURASI APLIKASI
-const SPREADSHEET_ID = "1uhg28YjA6WsmJfg_1PiXzkmuwKoaf6LQexs3cURcFL8"; // ID Spreadsheet Anda
-// ⚠️ PENTING: Ganti URL di bawah ini dengan URL Web App Anda setelah langkah Deploy di bawah selesai
-const API_URL = "https://script.google.com/macros/s/AKfycbx...GANTI_DENGAN_URL_DEPLOY_ANDA.../exec"; 
+const SPREADSHEET_ID = "1uhg28YjA6WsmJfg_1PiXzkmuwKoaf6LQexs3cURcFL8"; // ID Spreadsheet DDI Mattoanging
+const API_URL = "https://script.google.com/macros/s/AKfycbzfRbkzGbLVl-rcNJd308v7Fa9gQG4Qif3jyvzUD6vHSSSJmJf8JMk0M0CIdOx0AgR8qw/exec"; // URL Web App Anda
 
 // Fungsi Login Sederhana (Menyimpan sesi di browser)
 function login() {
@@ -69,7 +68,7 @@ function kirimAbsensi(status) {
     // Kirim ke Google Sheets via Apps Script Web App
     fetch(API_URL, {
         method: 'POST',
-        mode: 'no-cors', // Wajib untuk Google Apps Script
+        mode: 'no-cors', // Wajib untuk Google Apps Script agar tidak diblokir browser
         headers: {
             'Content-Type': 'application/json',
         },
