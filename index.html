@@ -1,0 +1,33 @@
+<!-- index.html -->
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ABSENSI DDI - Login</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="card" style="text-align: center; margin-top: 50px;">
+            <h1 style="color: var(--primary);">ABSENSI DDI</h1>
+            <p>Pondok Pesantren DDI Mattoanging Bantaeng</p>
+            <hr style="margin: 20px 0;">
+            <input type="text" id="username" placeholder="NIP / Username" style="width:100%; padding:10px; margin-bottom:10px; border-radius:8px; border:1px solid #ddd;">
+            <input type="password" id="password" placeholder="Password" style="width:100%; padding:10px; margin-bottom:20px; border-radius:8px; border:1px solid #ddd;">
+            <button class="btn-absen" onclick="login()">MASUK</button>
+        </div>
+
+        <!-- Rencana 1: Dashboard (Muncul setelah login) -->
+        <div id="dashboard" style="display:none;">
+            <div class="card">
+                <h2>Selamat Datang, <span id="namaUser"></span></h2>
+                <p>Status Hari Ini: <b>Hadir</b></p>
+                <p>Jadwal Berikutnya: <b>Kitab Kuning (14:00)</b></p>
+            </div>
+            <a href="pengguna.html" class="btn-absen" style="text-align:center; display:block; text-decoration:none;">BUKA MENU ABSENSI</a>
+        </div>
+    </div>
+    <script src="js/app.js"></script>
+</body>
+</html>
