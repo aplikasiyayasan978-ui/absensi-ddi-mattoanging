@@ -1,0 +1,47 @@
+<!-- master.html -->
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ABSENSI DDI - Master Data</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Master Data 1: Admin -->
+        <div class="card">
+            <h3>Master Data 1: Manajemen Admin</h3>
+            <table>
+                <tr><th>Username</th><th>Role</th><th>Aksi</th></tr>
+                <tr><td>admin_ddi</td><td>Super Admin</td><td><button>Edit</button></td></tr>
+            </table>
+        </div>
+
+        <!-- Master Data 2: Instansi (Profil) -->
+        <div class="card">
+            <h3>Master Data 2: Profil Instansi</h3>
+            <p><b>Nama:</b> Pondok Pesantren DDI Mattoanging</p>
+            <p><b>Lokasi:</b> Bantaeng, Sulawesi Selatan</p>
+            <button class="btn-absen" style="background:#F57C00; padding:10px;">Edit Profil</button>
+        </div>
+
+        <!-- Master Data 3: Instansi (Unit / Kelas / Mapel) -->
+        <div class="card">
+            <h3>Master Data 3: Unit / Kelas Instansi</h3>
+            <table>
+                <tr><th>Kode Unit</th><th>Nama Unit</th><th>Koordinator</th></tr>
+                <tr><td>MDA</td><td>Madrasah Diniyah Awaliyah</td><td>Ust. Ahmad</td></tr>
+                <tr><td>MTS</td><td>Madrasah Tsanawiyah</td><td>Ust. Muhammad</td></tr>
+            </table>
+        </div>
+    </div>
+    <div class="bottom-nav">
+        <a href="index.html">🏠 Dashboard</a>
+        <a href="pengguna.html">📅 Absen</a>
+        <a href="rekap.html">📊 Rekap</a>
+        <a href="master.html" class="active">⚙️ Master</a>
+    </div>
+    <script src="js/app.js"></script>
+</body>
+</html>
